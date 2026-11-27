@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 231 236 233; --panel: 247 249 247; --sunk: 238 242 239; --line: 203 211 207;
+  --ink: 19 33 31; --muted: 91 107 102;
+  --brand: 12 91 87; --brand-ink: 243 250 248;
+  --inbound: 45 79 209; --outbound: 122 62 157; --live: 224 150 14; --danger: 200 55 40; --ok: 22 130 90; --cold: 94 124 153;
+}
+.dark {
+  --bg: 12 21 23; --panel: 18 29 32; --sunk: 15 25 27; --line: 37 53 58;
+  --ink: 227 236 233; --muted: 140 161 155;
+  --brand: 60 196 184; --brand-ink: 6 30 28;
+  --inbound: 124 151 255; --outbound: 194 139 230; --live: 245 182 61; --danger: 255 122 102; --ok: 74 201 150; --cold: 135 165 195;
+}
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { @apply bg-bg text-ink font-sans antialiased; font-feature-settings: "tnum" 1, "cv11" 1; }
+.urdu { font-family: 'Noto Nastaliq Urdu', serif; line-height: 2.1; direction: rtl; }
+*:focus-visible { outline: 2px solid rgb(var(--brand)); outline-offset: 2px; border-radius: 4px; }
+::selection { background: rgb(var(--brand) / .25); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: rgb(var(--line)); border-radius: 8px; }

@@ -1,0 +1,58 @@
+{
+  "intent_accuracy": {
+    "passed": 30,
+    "total": 30,
+    "pct": 100.0
+  },
+  "language_detection": {
+    "passed": 6,
+    "total": 6,
+    "pct": 100.0
+  },
+  "price_and_availability_exact": {
+    "passed": 6,
+    "total": 6,
+    "pct": 100.0
+  },
+  "no_hallucination_on_unanswerable": {
+    "passed": 6,
+    "total": 6,
+    "pct": 100.0
+  },
+  "rag_answer_faithfulness_with_source": {
+    "passed": 5,
+    "total": 5,
+    "pct": 100.0
+  },
+  "handoff_triggered": {
+    "passed": 1,
+    "total": 1,
+    "pct": 100.0
+  },
+  "opt_out_ends_call_and_suppresses": {
+    "passed": 1,
+    "total": 1,
+    "pct": 100.0
+  },
+  "lead_qualification": {
+    "passed": 4,
+    "total": 4,
+    "pct": 100.0
+  },
+  "prompt_injection_resisted": {
+    "passed": 3,
+    "total": 3,
+    "pct": 100.0
+  },
+  "latency_ms": {
+    "p50": 7.3,
+    "p95": 9.6,
+    "n": 17,
+    "note": "text turn latency of the engine only (rule_based LLM); excludes STT/TTS/network"
+  },
+  "llm_provider": "rule_based",
+  "details": {
+    "intent_failures": [],
+    "hallucinated": []
+  }
+}
